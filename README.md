@@ -27,7 +27,7 @@ O conjunto de dados contém informações de veículos usados, incluindo:
 - Transmission	- Manual ou Automático
 - Owner	- Quantidade de proprietários
   
- ##🛠 Tecnologias Utilizadas
+ ## 🛠 Tecnologias Utilizadas
 
 - Python
 - Pandas
